@@ -1,0 +1,25 @@
+{
+  "run_date": "2026-12-26",
+  "n_galaxies": 15,
+  "n_points": 333,
+  "inputs": [
+    {"filename":"CamB_rotmod.dat","sha256":"06afe3e156162cfa4ac1b04d1108f56c90f8702f9a915f8d3054e3df3bead8ca","n_points":9},
+    {"filename":"UGC08837_rotmod.dat","sha256":"1b0c23a24e1284ba66d4b87cb49390e1b9f9167957496e2f69af3e85b4dd0c82","n_points":8},
+    {"filename":"UGC09133_rotmod.dat","sha256":"be94b89187d8239e4e9fbb7f4f4a4721cfe8d9c4cbbfbd9277d7b5666516bf7c","n_points":68},
+    {"filename":"UGC09992_rotmod.dat","sha256":"66888553b4721ae8414ad0c7d2648a570974aa589faadaf3d61331d9340461aa","n_points":5},
+    {"filename":"UGC10310_rotmod.dat","sha256":"66156a05800f15a3bfce103d3c0396e3d193249a53e275dc20fed38f4fa6bf0f","n_points":7},
+    {"filename":"UGC11455_rotmod.dat","sha256":"93c6e207c2d7ae403e185df413171271c6cf03836892241f5a593ece8c2bbe24","n_points":36},
+    {"filename":"UGC11557_rotmod.dat","sha256":"b73a9cdd1afce43d9734301bb1a772ddd9080edfb7faaca63e8ec8e5559bfe32","n_points":12},
+    {"filename":"UGC11820_rotmod.dat","sha256":"43e41221cb986a92036f6460fb979e8dd9542184208dce816f84a3e5723b4842","n_points":10},
+    {"filename":"UGC11914_rotmod.dat","sha256":"90eb236318000ba68e7c5ef99de2dc7a8c5b6b6a9a7509fdd7b964b59ad393df","n_points":65},
+    {"filename":"UGC12506_rotmod.dat","sha256":"addb78956587403527d980caf0181a28873532d629fd5a9edc10b09beb4e8793","n_points":31},
+    {"filename":"UGC12632_rotmod.dat","sha256":"627ad9eb26a537835b90491b40a2d7656433da0318f1d6a2ec24398fd5163073","n_points":15},
+    {"filename":"UGC12732_rotmod.dat","sha256":"0e8c59ece2b97294908992baf692cc8ba542a6609a9c36f5810d2d7747b4b296","n_points":16},
+    {"filename":"UGCA281_rotmod.dat","sha256":"d0c0433ab245b3187a702f1618f234051812aebdbd19d2d5ab6c86b90df0a393","n_points":7},
+    {"filename":"UGCA442_rotmod.dat","sha256":"65f8396d3869c241ebee71c36e1d4ba8c529694ef82cd5cdf38c9ca73d0ed66f","n_points":8},
+    {"filename":"UGCA444_rotmod.dat","sha256":"75814d6f80287edb44afdb4aa7ffb174eb8617ab9a7c2b073fd1eab3a9b03787","n_points":36}
+  ],
+  "fixed_assumptions":{"ups_disk":0.5,"ups_bulge":0.7},
+  "simple_a0_summary_m_s2":{"min":2.1412298879981777e-12,"median":8.657554350797446e-11,"max":3.693437337552829e-10},
+  "zf_n_boundary_count":7
+}
