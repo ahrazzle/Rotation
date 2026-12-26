@@ -19,6 +19,9 @@ The release candidate incorporates the SB-ROT-001 audit record, provenance corre
 
 ## External study integrations
 
+- [A0-BOUNDARY — MOND acceleration transition research](research/a0-boundary/README.md): six-part literature synthesis, interpolation crosswalk, SPARC reproducibility protocol, universality/EFE questions, independent constraints, and EFMW scope review. Numerical SPARC re-fit remains explicitly unrun.
+
+
 - [Holder Galaxy Rotation Study — six-part crosswalk](research/external/holder/README.md): pinned external source, galaxy-law comparison, handedness/counter-rotation, torsion-vorticity distinctions, lensing/multi-scale constraints, and reproducibility status. This is an external evidence crosswalk, not a reproduction or cosmic-rotation detection.
 
 ## Start here
