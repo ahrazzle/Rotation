@@ -1,6 +1,6 @@
 # A0-BOUNDARY — MOND acceleration transition research
 
-**Status:** literature and protocol phase completed; independent numerical SPARC re-fit not yet executed.  
+**Status:** literature/protocol phase completed; exploratory 15-galaxy user-supplied rotation-curve survey executed (A0-BOUNDARY-007). Full archive cross-validation and nuisance profiling remain unrun.  
 **Scope:** empirical behavior around the MOND acceleration scale, not a claim that MOND is established or that the boundary is a physical radius.
 
 ## Research question
@@ -50,7 +50,7 @@ Acquire the full SPARC mass-model tables and galaxy identifiers, then run a gala
 
 The fitting runner is [a0_sparc_pilot.py](a0_sparc_pilot.py). It reads the official Rotmod archive, constructs Newtonian baryonic and observed accelerations, fits simple/standard/Zhao–Famaey algebraic MOND response functions, and evaluates held-out galaxies using seeded K-fold splits.
 
-**Run status for this ChatGPT execution:** NOT RUN. The SPARC archive is registered on Zenodo (record 16284118; archive MD5 e4c8b92766026770ed35e5889064e12b), but the available execution environment could not download the binary archive. No fitted parameters or cross-validation scores are reported as if computed.
+**Full-archive run status:** NOT RUN. The Zenodo full archive was not acquired for this run. However, 15 individual SPARC-format galaxy files were supplied and fitted independently; see [A0-BOUNDARY-007 — 15-Galaxy Rotation-Curve Survey](A0-BOUNDARY-007-15-GALAXY-SURVEY.md) and its [input SHA-256 manifest](A0-BOUNDARY-007-input-manifest.json). The survey contains 333 accepted radial measurements and reports per-galaxy simple, standard, and Zhao–Famaey fits. It is exploratory: no shared/global a0 fit, galaxy-blocked cross-validation, or nuisance profiling was performed.
 
 Important limitations of this pilot: fixed disk/bulge mass-to-light ratios (0.5 and 0.7), no distance/inclination profiling, no covariance model for correlated rotation-curve errors, and algebraic interpolation rather than a full AQUAL/QUMOND field solution. Treat it as an initial reproducible diagnostic, not the definitive A0-003 experiment. The runner records the downloaded archive SHA-256 in its JSON output.
 
