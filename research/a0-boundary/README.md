@@ -44,3 +44,15 @@ Does the Newtonian-to-MOND transition have a universal acceleration scale and in
 ## Next execution gate
 
 Acquire the full SPARC mass-model tables and galaxy identifiers, then run a galaxy-blocked bootstrap and held-out-galaxy comparison using a single frozen likelihood, explicit nuisance parameters and published interpolation families. Do not call the protocol an independent replication until the raw data, environment, code, seeds, outputs and checksums are archived.
+
+
+## A0-007 — Executable SPARC pilot and run status
+
+The fitting runner is [a0_sparc_pilot.py](a0_sparc_pilot.py). It reads the official Rotmod archive, constructs Newtonian baryonic and observed accelerations, fits simple/standard/Zhao–Famaey algebraic MOND response functions, and evaluates held-out galaxies using seeded K-fold splits.
+
+**Run status for this ChatGPT execution:** NOT RUN. The SPARC archive is registered on Zenodo (record 16284118; archive MD5 e4c8b92766026770ed35e5889064e12b), but the available execution environment could not download the binary archive. No fitted parameters or cross-validation scores are reported as if computed.
+
+Important limitations of this pilot: fixed disk/bulge mass-to-light ratios (0.5 and 0.7), no distance/inclination profiling, no covariance model for correlated rotation-curve errors, and algebraic interpolation rather than a full AQUAL/QUMOND field solution. Treat it as an initial reproducible diagnostic, not the definitive A0-003 experiment. The runner records the downloaded archive SHA-256 in its JSON output.
+
+Source archive: https://zenodo.org/records/16284118
+Official SPARC project: https://astroweb.cwru.edu/SPARC/
