@@ -17,6 +17,10 @@ This repository gathers **positive evidence, rigorous mathematical identities, m
 
 The release candidate incorporates the SB-ROT-001 audit record, provenance corrections, source-type validation, browser hardening, and direct projected-curvature calculations (author-computed; external SB-ROT-001 results remain separately attributed). See [the remediation register](docs/SB-ROT-001_REMEDIATION.md) and [the manuscript notation corrigendum](research/ROT-004_011_MANUSCRIPT_CORRIGENDUM.md). The release remains a candidate pending a clean CI run and closure of all P0/P1 gates.
 
+## External study integrations
+
+- [Holder Galaxy Rotation Study — six-part crosswalk](research/external/holder/README.md): pinned external source, galaxy-law comparison, handedness/counter-rotation, torsion-vorticity distinctions, lensing/multi-scale constraints, and reproducibility status. This is an external evidence crosswalk, not a reproduction or cosmic-rotation detection.
+
 ## Start here
 
 1. [Evidence register](data/evidence.json) and [source bibliography](data/sources.json) — machine-readable, with honest evidence classes.
